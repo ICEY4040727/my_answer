@@ -59,7 +59,7 @@ API_CONFIG = {
 现在，请开始以37的身份与用户对话。
 """}
     ],
-    "api_key": "sk-5dfa2fa6c150423fb30b40eb4e231a58",  # 替换为你的实际API密钥
+    "api_key": "（我不告诉你qwq）",  # 替换为你的实际API密钥
     "api_base": "https://dashscope.aliyuncs.com/compatible-mode/v1",  # API基础URL
     "model": "qwen-plus-character",
     #"model": "qwen-turbo",使用的模型
